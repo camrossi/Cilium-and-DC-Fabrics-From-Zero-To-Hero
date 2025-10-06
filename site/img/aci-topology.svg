@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="342.46875 94.11719 668.09375 306.72656" width="668.09375" height="306.72656">
+  <defs>
+    <filter id="Shadow" filterUnits="userSpaceOnUse" x="275.65938" y="63.44453">
+      <feGaussianBlur in="SourceAlpha" result="blur" stdDeviation="1.308"/>
+      <feOffset in="blur" result="offset" dx="0" dy="2"/>
+      <feFlood flood-color="black" flood-opacity=".5" result="flood"/>
+      <feComposite in="flood" in2="offset" operator="in"/>
+    </filter>
+  </defs>
+  <g id="Canvas_1" stroke-opacity="1" fill="none" stroke-dasharray="none" fill-opacity="1" stroke="none">
+    <title>Canvas 1</title>
+    <rect fill="white" x="342.46875" y="94.11719" width="668.09375" height="306.72656"/>
+    <g id="Canvas_1_Layer_1">
+      <title>Layer 1</title>
+      <g id="Line_15_shadow" filter="url(#Shadow)">
+        <line x1="450.909" y1="252.34375" x2="567.0597" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_16_shadow" filter="url(#Shadow)">
+        <line x1="476.3493" y1="252.34375" x2="708.6507" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_17_shadow" filter="url(#Shadow)">
+        <line x1="592.5" y1="252.34375" x2="592.5" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_18_shadow" filter="url(#Shadow)">
+        <line x1="617.9403" y1="252.34375" x2="734.091" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_19_shadow" filter="url(#Shadow)">
+        <line x1="734.091" y1="252.34375" x2="617.9403" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_20_shadow" filter="url(#Shadow)">
+        <line x1="759.53125" y1="252.34375" x2="759.53125" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_21_shadow" filter="url(#Shadow)">
+        <line x1="875.682" y1="252.34375" x2="643.3805" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_23_shadow" filter="url(#Shadow)">
+        <line x1="901.1222" y1="252.34375" x2="784.9715" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_29_shadow" filter="url(#Shadow)">
+        <line x1="453.8805" y1="297.34375" x2="514.4922" y2="345.34375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_30_shadow" filter="url(#Shadow)">
+        <line x1="567.6039" y1="297.34375" x2="514.4922" y2="345.34375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_31_shadow" filter="url(#Shadow)">
+        <line x1="784.4274" y1="297.34375" x2="837.5391" y2="345.34375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_32_shadow" filter="url(#Shadow)">
+        <line x1="898.1508" y1="297.34375" x2="837.5391" y2="345.34375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_2">
+        <rect x="352.96875" y="252.34375" width="145" height="45" fill="white"/>
+        <rect x="352.96875" y="252.34375" width="145" height="45" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(357.96875 265.61975)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="38.748" y="15" xml:space="preserve">Leaf201</tspan>
+        </text>
+      </g>
+      <g id="Graphic_3">
+        <rect x="520" y="252.34375" width="145" height="45" fill="white"/>
+        <rect x="520" y="252.34375" width="145" height="45" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(525 265.61975)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="38.748" y="15" xml:space="preserve">Leaf202</tspan>
+        </text>
+      </g>
+      <g id="Graphic_6">
+        <rect x="687.03125" y="252.34375" width="145" height="45" fill="#ff8080"/>
+        <rect x="687.03125" y="252.34375" width="145" height="45" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(692.03125 265.61975)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="38.748" y="15" xml:space="preserve">Leaf203</tspan>
+        </text>
+      </g>
+      <g id="Graphic_5">
+        <rect x="854.0625" y="252.34375" width="145" height="45" fill="#ff8080"/>
+        <rect x="854.0625" y="252.34375" width="145" height="45" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(859.0625 265.61975)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="38.748" y="15" xml:space="preserve">Leaf204</tspan>
+        </text>
+      </g>
+      <g id="Graphic_7">
+        <rect x="352.96875" y="345.34375" width="646.09375" height="45" fill="white"/>
+        <rect x="352.96875" y="345.34375" width="646.09375" height="45" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(357.96875 358.61975)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="254.47888" y="15" xml:space="preserve">OpenShift Cluster</tspan>
+        </text>
+      </g>
+      <g id="Graphic_13">
+        <rect x="520" y="104.61719" width="145" height="45" fill="white"/>
+        <rect x="520" y="104.61719" width="145" height="45" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(525 117.89319)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="33.708" y="15" xml:space="preserve">Spine298</tspan>
+        </text>
+      </g>
+      <g id="Graphic_14">
+        <rect x="687.03125" y="104.61719" width="145" height="45" fill="white"/>
+        <rect x="687.03125" y="104.61719" width="145" height="45" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(692.03125 117.89319)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="33.708" y="15" xml:space="preserve">Spine299</tspan>
+        </text>
+      </g>
+      <g id="Line_15">
+        <line x1="450.909" y1="252.34375" x2="567.0597" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_16">
+        <line x1="476.3493" y1="252.34375" x2="708.6507" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_17">
+        <line x1="592.5" y1="252.34375" x2="592.5" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_18">
+        <line x1="617.9403" y1="252.34375" x2="734.091" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_19">
+        <line x1="734.091" y1="252.34375" x2="617.9403" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_20">
+        <line x1="759.53125" y1="252.34375" x2="759.53125" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_21">
+        <line x1="875.682" y1="252.34375" x2="643.3805" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_23">
+        <line x1="901.1222" y1="252.34375" x2="784.9715" y2="149.61719" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_29">
+        <line x1="453.8805" y1="297.34375" x2="514.4922" y2="345.34375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_30">
+        <line x1="567.6039" y1="297.34375" x2="514.4922" y2="345.34375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_31">
+        <line x1="784.4274" y1="297.34375" x2="837.5391" y2="345.34375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_32">
+        <line x1="898.1508" y1="297.34375" x2="837.5391" y2="345.34375" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_33">
+        <ellipse cx="515.09766" cy="327.7578" rx="37.0000591223702" ry="8.50001358216616" fill="white"/>
+        <ellipse cx="515.09766" cy="327.7578" rx="37.0000591223702" ry="8.50001358216616" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(490.49766 318.5338)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="9.64" y="15" xml:space="preserve">vPC</tspan>
+        </text>
+      </g>
+      <g id="Graphic_34">
+        <ellipse cx="836.3711" cy="327.7578" rx="37.0000591223702" ry="8.50001358216616" fill="white"/>
+        <ellipse cx="836.3711" cy="327.7578" rx="37.0000591223702" ry="8.50001358216616" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(811.7711 318.5338)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="9.64" y="15" xml:space="preserve">vPC</tspan>
+        </text>
+      </g>
+      <g id="Group_40">
+        <g id="Line_38">
+          <line x1="854.0625" y1="194.7754" x2="999.0625" y2="193.98242" stroke="#f77f80" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+        </g>
+        <g id="Graphic_39">
+          <rect x="880.5691" y="181.16178" width="99.712" height="26.391998" fill="white"/>
+          <text transform="translate(885.5691 186.16178)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="14" fill="black" x="0" y="13" xml:space="preserve">Anchor Nodes</tspan>
+          </text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

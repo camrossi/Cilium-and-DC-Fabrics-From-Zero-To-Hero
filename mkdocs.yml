@@ -1,0 +1,82 @@
+---
+site_name: "LTRDCN- Cilium and DC Fabrics From Zero To Hero"
+site_description: "LTRDCN- Cilium and DC Fabrics From Zero To Hero"
+site_author: "Camillo Rossi, Rob van der Kind"
+copyright: Copyright © 2025 Cisco
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
+    - navigation.instant
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - content.code.copy
+    - toc.integrate
+  custom_dir: docs/overrides
+  palette:
+    # Palette toggle for light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Palette toggle for dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  logo: assets/cisco_logo.png
+  favicon: assets/cisco_logo.png
+extra:
+  generator: false
+extra_css:
+  - stylesheets/extra.css
+plugins:
+  - search
+markdown_extensions:
+  - md_in_html
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - meta
+  - tables
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:materialx.emoji.twemoji
+      emoji_generator: !!python/name:materialx.emoji.to_svg
+  - pymdownx.highlight
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Lab:
+      - Overview: overview.md
+      - Topologies: topologies.md
+      - About This Lab: lab_access.md
+      - Task 1 - Kubernetes Overview: k8s_overview.md
+      - Task 2 ACI - Cilium Integration with ACI: cilium_aci_integration.md
+      - Task 2 NX-OS - Cilium Integration NX-OS VXLAN EVPN: cilium_nxos_integration.md
+      - Task 3 - Application Deployment in Kubernetes: k8s_app_deployment.md
+      - Task 4 - Securing and Monitoring Application Policies: k8s_app_security.md
+      - Task 5 ACI - Exposing Applications to External Clients: k8s_app_exposing.md
+      - Task 6 ACI - Securing External Services: k8s_app_aci_sec_external.md
+      - Task 6 NX-OS - Securing External Services: k8s_app_nxos_sec_external.md
+      - Task 7 ACI - Egress Gateways and Pod Identity Preservation: k8s_app_aci_egress_gateways.md
+      - Task 7 NX-OS - Egress Gateways and Pod Identity Preservation: k8s_app_nxos_egress_gateways.md
+      - Task 8 ACI - Monitoring Application Health with Nexus Dashboard Insights: k8s_app_aci_monitoring_ndi.md
+      - Task 8 NX-OS - Monitoring Application Health with Nexus Dashboard Insights: k8s_app_nxos_monitoring_ndi.md
+      - Conclusion: conclusion.md
+
